@@ -1,0 +1,1 @@
+This mini project was design to get students to utilize all of their skills from the past four years of class. In this project, students were tasked with connecting and programming a Raspberry Pi Zero to count the number of automobiles during different periods of traffic. 
